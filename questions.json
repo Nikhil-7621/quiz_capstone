@@ -1,0 +1,116 @@
+[
+  {
+    "id": "Q1",
+    "type": "mcq",
+    "topic": "Programming Basics",
+    "question": "Which data type stores True or False in Python?",
+    "options": ["bool", "int", "str", "float"],
+    "answer": "bool"
+  },
+  {
+    "id": "Q2",
+    "type": "tf",
+    "topic": "Programming Basics",
+    "question": "A while loop continues to execute as long as its condition evaluates to True.",
+    "answer": true
+  },
+  {
+    "id": "Q3",
+    "type": "mcq",
+    "topic": "Programming Basics",
+    "question": "Which keyword is used to define a function in Python?",
+    "options": ["def", "func", "function", "define"],
+    "answer": "def"
+  },
+  {
+    "id": "Q4",
+    "type": "tf",
+    "topic": "Programming Basics",
+    "question": "In Python, indentation is optional and only used for readability.",
+    "answer": false
+  },
+  {
+    "id": "Q5",
+    "type": "mcq",
+    "topic": "Programming Basics",
+    "question": "What is the output of 2 ** 3 in Python?",
+    "options": ["8", "6", "9", "5"],
+    "answer": "8"
+  },
+  {
+    "id": "Q6",
+    "type": "mcq",
+    "topic": "Data Structures",
+    "question": "Which data structure follows First-In, First-Out (FIFO) order?",
+    "options": ["Queue", "Stack", "Tree", "Graph"],
+    "answer": "Queue"
+  },
+  {
+    "id": "Q7",
+    "type": "mcq",
+    "topic": "Data Structures",
+    "question": "Which data structure follows Last-In, First-Out (LIFO) order?",
+    "options": ["Stack", "Queue", "Linked List", "Hash Map"],
+    "answer": "Stack"
+  },
+  {
+    "id": "Q8",
+    "type": "tf",
+    "topic": "Data Structures",
+    "question": "A Python list is mutable, meaning its elements can be changed after creation.",
+    "answer": true
+  },
+  {
+    "id": "Q9",
+    "type": "tf",
+    "topic": "Data Structures",
+    "question": "Python tuples can be modified in place after being created.",
+    "answer": false
+  },
+  {
+    "id": "Q10",
+    "type": "mcq",
+    "topic": "Data Structures",
+    "question": "Which data structure stores unique elements in Python?",
+    "options": ["set", "list", "tuple", "str"],
+    "answer": "set"
+  },
+  {
+    "id": "Q11",
+    "type": "mcq",
+    "topic": "Python OOP",
+    "question": "Which special method initializes a new object in a Python class?",
+    "options": ["__init__", "__main__", "__start__", "__new_obj__"],
+    "answer": "__init__"
+  },
+  {
+    "id": "Q12",
+    "type": "tf",
+    "topic": "Python OOP",
+    "question": "Inheritance allows a child class to reuse attributes and methods of a parent class.",
+    "answer": true
+  },
+  {
+    "id": "Q13",
+    "type": "mcq",
+    "topic": "Python OOP",
+    "question": "Which keyword is used inside a child class to call the parent class constructor?",
+    "options": ["super()", "parent()", "base()", "inherit()"],
+    "answer": "super()"
+  },
+  {
+    "id": "Q14",
+    "type": "tf",
+    "topic": "Python OOP",
+    "question": "An object is an instance of a class.",
+    "answer": true
+  },
+  {
+    "id": "Q15",
+    "type": "mcq",
+    "topic": "Python OOP",
+    "question": "Having methods with the same name behaving differently across classes is called:",
+    "options": ["Polymorphism", "Compilation", "Recursion", "Indexing"],
+    "answer": "Polymorphism"
+  }
+]
